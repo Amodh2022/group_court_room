@@ -50,5 +50,7 @@ jobs:
         with:
           channel: stable
       - run: flutter pub get
-      - run: flutter analyze
+      # Infos (such as upstream Flutter deprecations) are reported but do not
+      # fail the build; warnings and errors still do.
+      - run: flutter analyze --no-fatal-infos
       - run: flutter test
