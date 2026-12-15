@@ -12,3 +12,6 @@ build/
 # Firebase admin keys (never commit)
 *firebase*adminsdk*.json
 *-firebase-admin.json
+
+# Python build output
+*.egg-info/
